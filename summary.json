@@ -1,0 +1,746 @@
+{
+    "overall_summary": {
+        "total_appointments": 110527,
+        "total_no_shows": 22319,
+        "total_attended": 88208,
+        "overall_no_show_rate_pct": 20.19
+    },
+    "breakdown": [
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "AEROPORTO",
+            "appointments": 8,
+            "no_shows": 1,
+            "attended": 7,
+            "no_show_rate_pct": 12.5
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "ANDORINHAS",
+            "appointments": 2262,
+            "no_shows": 521,
+            "attended": 1741,
+            "no_show_rate_pct": 23.03
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "ANT\u00d4NIO HON\u00d3RIO",
+            "appointments": 271,
+            "no_shows": 50,
+            "attended": 221,
+            "no_show_rate_pct": 18.45
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "ARIOVALDO FAVALESSA",
+            "appointments": 282,
+            "no_shows": 62,
+            "attended": 220,
+            "no_show_rate_pct": 21.99
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "BARRO VERMELHO",
+            "appointments": 423,
+            "no_shows": 91,
+            "attended": 332,
+            "no_show_rate_pct": 21.51
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "BELA VISTA",
+            "appointments": 1907,
+            "no_shows": 384,
+            "attended": 1523,
+            "no_show_rate_pct": 20.14
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "BENTO FERREIRA",
+            "appointments": 858,
+            "no_shows": 193,
+            "attended": 665,
+            "no_show_rate_pct": 22.49
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "BOA VISTA",
+            "appointments": 312,
+            "no_shows": 58,
+            "attended": 254,
+            "no_show_rate_pct": 18.59
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "BONFIM",
+            "appointments": 2773,
+            "no_shows": 550,
+            "attended": 2223,
+            "no_show_rate_pct": 19.83
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "CARATO\u00cdRA",
+            "appointments": 2565,
+            "no_shows": 591,
+            "attended": 1974,
+            "no_show_rate_pct": 23.04
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "CENTRO",
+            "appointments": 3334,
+            "no_shows": 703,
+            "attended": 2631,
+            "no_show_rate_pct": 21.09
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "COMDUSA",
+            "appointments": 310,
+            "no_shows": 56,
+            "attended": 254,
+            "no_show_rate_pct": 18.06
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "CONQUISTA",
+            "appointments": 849,
+            "no_shows": 160,
+            "attended": 689,
+            "no_show_rate_pct": 18.85
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "CONSOLA\u00c7\u00c3O",
+            "appointments": 1376,
+            "no_shows": 237,
+            "attended": 1139,
+            "no_show_rate_pct": 17.22
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "CRUZAMENTO",
+            "appointments": 1398,
+            "no_shows": 304,
+            "attended": 1094,
+            "no_show_rate_pct": 21.75
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "DA PENHA",
+            "appointments": 2217,
+            "no_shows": 429,
+            "attended": 1788,
+            "no_show_rate_pct": 19.35
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "DE LOURDES",
+            "appointments": 305,
+            "no_shows": 47,
+            "attended": 258,
+            "no_show_rate_pct": 15.41
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "DO CABRAL",
+            "appointments": 560,
+            "no_shows": 88,
+            "attended": 472,
+            "no_show_rate_pct": 15.71
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "DO MOSCOSO",
+            "appointments": 413,
+            "no_shows": 92,
+            "attended": 321,
+            "no_show_rate_pct": 22.28
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "DO QUADRO",
+            "appointments": 849,
+            "no_shows": 140,
+            "attended": 709,
+            "no_show_rate_pct": 16.49
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "ENSEADA DO SU\u00c1",
+            "appointments": 235,
+            "no_shows": 52,
+            "attended": 183,
+            "no_show_rate_pct": 22.13
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "ESTRELINHA",
+            "appointments": 538,
+            "no_shows": 106,
+            "attended": 432,
+            "no_show_rate_pct": 19.7
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "FONTE GRANDE",
+            "appointments": 682,
+            "no_shows": 149,
+            "attended": 533,
+            "no_show_rate_pct": 21.85
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "FORTE S\u00c3O JO\u00c3O",
+            "appointments": 1889,
+            "no_shows": 346,
+            "attended": 1543,
+            "no_show_rate_pct": 18.32
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "FRADINHOS",
+            "appointments": 258,
+            "no_shows": 48,
+            "attended": 210,
+            "no_show_rate_pct": 18.6
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "GOIABEIRAS",
+            "appointments": 700,
+            "no_shows": 137,
+            "attended": 563,
+            "no_show_rate_pct": 19.57
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "GRANDE VIT\u00d3RIA",
+            "appointments": 1071,
+            "no_shows": 217,
+            "attended": 854,
+            "no_show_rate_pct": 20.26
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "GURIGICA",
+            "appointments": 2018,
+            "no_shows": 456,
+            "attended": 1562,
+            "no_show_rate_pct": 22.6
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "HORTO",
+            "appointments": 175,
+            "no_shows": 42,
+            "attended": 133,
+            "no_show_rate_pct": 24.0
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "ILHA DAS CAIEIRAS",
+            "appointments": 1071,
+            "no_shows": 235,
+            "attended": 836,
+            "no_show_rate_pct": 21.94
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "ILHA DE SANTA MARIA",
+            "appointments": 1885,
+            "no_shows": 361,
+            "attended": 1524,
+            "no_show_rate_pct": 19.15
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "ILHA DO BOI",
+            "appointments": 35,
+            "no_shows": 3,
+            "attended": 32,
+            "no_show_rate_pct": 8.57
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "ILHA DO FRADE",
+            "appointments": 10,
+            "no_shows": 2,
+            "attended": 8,
+            "no_show_rate_pct": 20.0
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "ILHA DO PR\u00cdNCIPE",
+            "appointments": 2266,
+            "no_shows": 532,
+            "attended": 1734,
+            "no_show_rate_pct": 23.48
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "ILHAS OCE\u00c2NICAS DE TRINDADE",
+            "appointments": 2,
+            "no_shows": 2,
+            "attended": 0,
+            "no_show_rate_pct": 100.0
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "INHANGUET\u00c1",
+            "appointments": 1057,
+            "no_shows": 202,
+            "attended": 855,
+            "no_show_rate_pct": 19.11
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "ITARAR\u00c9",
+            "appointments": 3514,
+            "no_shows": 923,
+            "attended": 2591,
+            "no_show_rate_pct": 26.27
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "JABOUR",
+            "appointments": 2509,
+            "no_shows": 451,
+            "attended": 2058,
+            "no_show_rate_pct": 17.98
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "JARDIM CAMBURI",
+            "appointments": 7717,
+            "no_shows": 1465,
+            "attended": 6252,
+            "no_show_rate_pct": 18.98
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "JARDIM DA PENHA",
+            "appointments": 3877,
+            "no_shows": 631,
+            "attended": 3246,
+            "no_show_rate_pct": 16.28
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "JESUS DE NAZARETH",
+            "appointments": 2853,
+            "no_shows": 696,
+            "attended": 2157,
+            "no_show_rate_pct": 24.4
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "JOANA D\u00b4ARC",
+            "appointments": 1427,
+            "no_shows": 258,
+            "attended": 1169,
+            "no_show_rate_pct": 18.08
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "JUCUTUQUARA",
+            "appointments": 694,
+            "no_shows": 133,
+            "attended": 561,
+            "no_show_rate_pct": 19.16
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "MARIA ORTIZ",
+            "appointments": 5805,
+            "no_shows": 1219,
+            "attended": 4586,
+            "no_show_rate_pct": 21.0
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "MARU\u00cdPE",
+            "appointments": 1902,
+            "no_shows": 424,
+            "attended": 1478,
+            "no_show_rate_pct": 22.29
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "MATA DA PRAIA",
+            "appointments": 644,
+            "no_shows": 110,
+            "attended": 534,
+            "no_show_rate_pct": 17.08
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "MONTE BELO",
+            "appointments": 824,
+            "no_shows": 166,
+            "attended": 658,
+            "no_show_rate_pct": 20.15
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "MORADA DE CAMBURI",
+            "appointments": 96,
+            "no_shows": 16,
+            "attended": 80,
+            "no_show_rate_pct": 16.67
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "M\u00c1RIO CYPRESTE",
+            "appointments": 371,
+            "no_shows": 54,
+            "attended": 317,
+            "no_show_rate_pct": 14.56
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "NAZARETH",
+            "appointments": 135,
+            "no_shows": 29,
+            "attended": 106,
+            "no_show_rate_pct": 21.48
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "NOVA PALESTINA",
+            "appointments": 2264,
+            "no_shows": 402,
+            "attended": 1862,
+            "no_show_rate_pct": 17.76
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "PARQUE INDUSTRIAL",
+            "appointments": 1,
+            "no_shows": 0,
+            "attended": 1,
+            "no_show_rate_pct": 0.0
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "PARQUE MOSCOSO",
+            "appointments": 802,
+            "no_shows": 179,
+            "attended": 623,
+            "no_show_rate_pct": 22.32
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "PIEDADE",
+            "appointments": 452,
+            "no_shows": 88,
+            "attended": 364,
+            "no_show_rate_pct": 19.47
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "PONTAL DE CAMBURI",
+            "appointments": 69,
+            "no_shows": 12,
+            "attended": 57,
+            "no_show_rate_pct": 17.39
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "PRAIA DO CANTO",
+            "appointments": 1035,
+            "no_shows": 190,
+            "attended": 845,
+            "no_show_rate_pct": 18.36
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "PRAIA DO SU\u00c1",
+            "appointments": 1288,
+            "no_shows": 294,
+            "attended": 994,
+            "no_show_rate_pct": 22.83
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "REDEN\u00c7\u00c3O",
+            "appointments": 1553,
+            "no_shows": 275,
+            "attended": 1278,
+            "no_show_rate_pct": 17.71
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "REP\u00daBLICA",
+            "appointments": 835,
+            "no_shows": 143,
+            "attended": 692,
+            "no_show_rate_pct": 17.13
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "RESIST\u00caNCIA",
+            "appointments": 4431,
+            "no_shows": 906,
+            "attended": 3525,
+            "no_show_rate_pct": 20.45
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "ROM\u00c3O",
+            "appointments": 2215,
+            "no_shows": 474,
+            "attended": 1741,
+            "no_show_rate_pct": 21.4
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "SANTA CEC\u00cdLIA",
+            "appointments": 448,
+            "no_shows": 123,
+            "attended": 325,
+            "no_show_rate_pct": 27.46
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "SANTA CLARA",
+            "appointments": 506,
+            "no_shows": 134,
+            "attended": 372,
+            "no_show_rate_pct": 26.48
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "SANTA HELENA",
+            "appointments": 178,
+            "no_shows": 37,
+            "attended": 141,
+            "no_show_rate_pct": 20.79
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "SANTA LU\u00cdZA",
+            "appointments": 428,
+            "no_shows": 77,
+            "attended": 351,
+            "no_show_rate_pct": 17.99
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "SANTA L\u00daCIA",
+            "appointments": 438,
+            "no_shows": 86,
+            "attended": 352,
+            "no_show_rate_pct": 19.63
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "SANTA MARTHA",
+            "appointments": 3131,
+            "no_shows": 496,
+            "attended": 2635,
+            "no_show_rate_pct": 15.84
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "SANTA TEREZA",
+            "appointments": 1332,
+            "no_shows": 272,
+            "attended": 1060,
+            "no_show_rate_pct": 20.42
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "SANTO ANDR\u00c9",
+            "appointments": 2571,
+            "no_shows": 508,
+            "attended": 2063,
+            "no_show_rate_pct": 19.76
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "SANTO ANT\u00d4NIO",
+            "appointments": 2746,
+            "no_shows": 484,
+            "attended": 2262,
+            "no_show_rate_pct": 17.63
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "SANTOS DUMONT",
+            "appointments": 1276,
+            "no_shows": 369,
+            "attended": 907,
+            "no_show_rate_pct": 28.92
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "SANTOS REIS",
+            "appointments": 547,
+            "no_shows": 112,
+            "attended": 435,
+            "no_show_rate_pct": 20.48
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "SEGURAN\u00c7A DO LAR",
+            "appointments": 145,
+            "no_shows": 28,
+            "attended": 117,
+            "no_show_rate_pct": 19.31
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "SOLON BORGES",
+            "appointments": 469,
+            "no_shows": 69,
+            "attended": 400,
+            "no_show_rate_pct": 14.71
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "S\u00c3O BENEDITO",
+            "appointments": 1439,
+            "no_shows": 287,
+            "attended": 1152,
+            "no_show_rate_pct": 19.94
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "S\u00c3O CRIST\u00d3V\u00c3O",
+            "appointments": 1836,
+            "no_shows": 363,
+            "attended": 1473,
+            "no_show_rate_pct": 19.77
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "S\u00c3O JOS\u00c9",
+            "appointments": 1977,
+            "no_shows": 428,
+            "attended": 1549,
+            "no_show_rate_pct": 21.65
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "S\u00c3O PEDRO",
+            "appointments": 2448,
+            "no_shows": 515,
+            "attended": 1933,
+            "no_show_rate_pct": 21.04
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "TABUAZEIRO",
+            "appointments": 3132,
+            "no_shows": 573,
+            "attended": 2559,
+            "no_show_rate_pct": 18.3
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "UNIVERSIT\u00c1RIO",
+            "appointments": 152,
+            "no_shows": 32,
+            "attended": 120,
+            "no_show_rate_pct": 21.05
+        },
+        {
+            "category": "Clinic (Neighbourhood)",
+            "group": "VILA RUBIM",
+            "appointments": 851,
+            "no_shows": 141,
+            "attended": 710,
+            "no_show_rate_pct": 16.57
+        },
+        {
+            "category": "Weekday",
+            "group": "Friday",
+            "appointments": 19019,
+            "no_shows": 4037,
+            "attended": 14982,
+            "no_show_rate_pct": 21.23
+        },
+        {
+            "category": "Weekday",
+            "group": "Monday",
+            "appointments": 22715,
+            "no_shows": 4690,
+            "attended": 18025,
+            "no_show_rate_pct": 20.65
+        },
+        {
+            "category": "Weekday",
+            "group": "Saturday",
+            "appointments": 39,
+            "no_shows": 9,
+            "attended": 30,
+            "no_show_rate_pct": 23.08
+        },
+        {
+            "category": "Weekday",
+            "group": "Thursday",
+            "appointments": 17247,
+            "no_shows": 3338,
+            "attended": 13909,
+            "no_show_rate_pct": 19.35
+        },
+        {
+            "category": "Weekday",
+            "group": "Tuesday",
+            "appointments": 25640,
+            "no_shows": 5152,
+            "attended": 20488,
+            "no_show_rate_pct": 20.09
+        },
+        {
+            "category": "Weekday",
+            "group": "Wednesday",
+            "appointments": 25867,
+            "no_shows": 5093,
+            "attended": 20774,
+            "no_show_rate_pct": 19.69
+        },
+        {
+            "category": "Patient Age Group",
+            "group": "Adults",
+            "appointments": 30072,
+            "no_shows": 5656,
+            "attended": 24416,
+            "no_show_rate_pct": 18.81
+        },
+        {
+            "category": "Patient Age Group",
+            "group": "Children/Teens",
+            "appointments": 27379,
+            "no_shows": 5997,
+            "attended": 21382,
+            "no_show_rate_pct": 21.9
+        },
+        {
+            "category": "Patient Age Group",
+            "group": "Seniors",
+            "appointments": 21173,
+            "no_shows": 3242,
+            "attended": 17931,
+            "no_show_rate_pct": 15.31
+        },
+        {
+            "category": "Patient Age Group",
+            "group": "Unknown",
+            "appointments": 1,
+            "no_shows": 0,
+            "attended": 1,
+            "no_show_rate_pct": 0.0
+        },
+        {
+            "category": "Patient Age Group",
+            "group": "Young Adults",
+            "appointments": 31902,
+            "no_shows": 7424,
+            "attended": 24478,
+            "no_show_rate_pct": 23.27
+        }
+    ]
+}

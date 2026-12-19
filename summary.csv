@@ -1,0 +1,93 @@
+category,group,appointments,no_shows,attended,no_show_rate_pct
+Clinic (Neighbourhood),AEROPORTO,8,1,7,12.5
+Clinic (Neighbourhood),ANDORINHAS,2262,521,1741,23.03
+Clinic (Neighbourhood),ANTÔNIO HONÓRIO,271,50,221,18.45
+Clinic (Neighbourhood),ARIOVALDO FAVALESSA,282,62,220,21.99
+Clinic (Neighbourhood),BARRO VERMELHO,423,91,332,21.51
+Clinic (Neighbourhood),BELA VISTA,1907,384,1523,20.14
+Clinic (Neighbourhood),BENTO FERREIRA,858,193,665,22.49
+Clinic (Neighbourhood),BOA VISTA,312,58,254,18.59
+Clinic (Neighbourhood),BONFIM,2773,550,2223,19.83
+Clinic (Neighbourhood),CARATOÍRA,2565,591,1974,23.04
+Clinic (Neighbourhood),CENTRO,3334,703,2631,21.09
+Clinic (Neighbourhood),COMDUSA,310,56,254,18.06
+Clinic (Neighbourhood),CONQUISTA,849,160,689,18.85
+Clinic (Neighbourhood),CONSOLAÇÃO,1376,237,1139,17.22
+Clinic (Neighbourhood),CRUZAMENTO,1398,304,1094,21.75
+Clinic (Neighbourhood),DA PENHA,2217,429,1788,19.35
+Clinic (Neighbourhood),DE LOURDES,305,47,258,15.41
+Clinic (Neighbourhood),DO CABRAL,560,88,472,15.71
+Clinic (Neighbourhood),DO MOSCOSO,413,92,321,22.28
+Clinic (Neighbourhood),DO QUADRO,849,140,709,16.49
+Clinic (Neighbourhood),ENSEADA DO SUÁ,235,52,183,22.13
+Clinic (Neighbourhood),ESTRELINHA,538,106,432,19.7
+Clinic (Neighbourhood),FONTE GRANDE,682,149,533,21.85
+Clinic (Neighbourhood),FORTE SÃO JOÃO,1889,346,1543,18.32
+Clinic (Neighbourhood),FRADINHOS,258,48,210,18.6
+Clinic (Neighbourhood),GOIABEIRAS,700,137,563,19.57
+Clinic (Neighbourhood),GRANDE VITÓRIA,1071,217,854,20.26
+Clinic (Neighbourhood),GURIGICA,2018,456,1562,22.6
+Clinic (Neighbourhood),HORTO,175,42,133,24.0
+Clinic (Neighbourhood),ILHA DAS CAIEIRAS,1071,235,836,21.94
+Clinic (Neighbourhood),ILHA DE SANTA MARIA,1885,361,1524,19.15
+Clinic (Neighbourhood),ILHA DO BOI,35,3,32,8.57
+Clinic (Neighbourhood),ILHA DO FRADE,10,2,8,20.0
+Clinic (Neighbourhood),ILHA DO PRÍNCIPE,2266,532,1734,23.48
+Clinic (Neighbourhood),ILHAS OCEÂNICAS DE TRINDADE,2,2,0,100.0
+Clinic (Neighbourhood),INHANGUETÁ,1057,202,855,19.11
+Clinic (Neighbourhood),ITARARÉ,3514,923,2591,26.27
+Clinic (Neighbourhood),JABOUR,2509,451,2058,17.98
+Clinic (Neighbourhood),JARDIM CAMBURI,7717,1465,6252,18.98
+Clinic (Neighbourhood),JARDIM DA PENHA,3877,631,3246,16.28
+Clinic (Neighbourhood),JESUS DE NAZARETH,2853,696,2157,24.4
+Clinic (Neighbourhood),JOANA D´ARC,1427,258,1169,18.08
+Clinic (Neighbourhood),JUCUTUQUARA,694,133,561,19.16
+Clinic (Neighbourhood),MARIA ORTIZ,5805,1219,4586,21.0
+Clinic (Neighbourhood),MARUÍPE,1902,424,1478,22.29
+Clinic (Neighbourhood),MATA DA PRAIA,644,110,534,17.08
+Clinic (Neighbourhood),MONTE BELO,824,166,658,20.15
+Clinic (Neighbourhood),MORADA DE CAMBURI,96,16,80,16.67
+Clinic (Neighbourhood),MÁRIO CYPRESTE,371,54,317,14.56
+Clinic (Neighbourhood),NAZARETH,135,29,106,21.48
+Clinic (Neighbourhood),NOVA PALESTINA,2264,402,1862,17.76
+Clinic (Neighbourhood),PARQUE INDUSTRIAL,1,0,1,0.0
+Clinic (Neighbourhood),PARQUE MOSCOSO,802,179,623,22.32
+Clinic (Neighbourhood),PIEDADE,452,88,364,19.47
+Clinic (Neighbourhood),PONTAL DE CAMBURI,69,12,57,17.39
+Clinic (Neighbourhood),PRAIA DO CANTO,1035,190,845,18.36
+Clinic (Neighbourhood),PRAIA DO SUÁ,1288,294,994,22.83
+Clinic (Neighbourhood),REDENÇÃO,1553,275,1278,17.71
+Clinic (Neighbourhood),REPÚBLICA,835,143,692,17.13
+Clinic (Neighbourhood),RESISTÊNCIA,4431,906,3525,20.45
+Clinic (Neighbourhood),ROMÃO,2215,474,1741,21.4
+Clinic (Neighbourhood),SANTA CECÍLIA,448,123,325,27.46
+Clinic (Neighbourhood),SANTA CLARA,506,134,372,26.48
+Clinic (Neighbourhood),SANTA HELENA,178,37,141,20.79
+Clinic (Neighbourhood),SANTA LUÍZA,428,77,351,17.99
+Clinic (Neighbourhood),SANTA LÚCIA,438,86,352,19.63
+Clinic (Neighbourhood),SANTA MARTHA,3131,496,2635,15.84
+Clinic (Neighbourhood),SANTA TEREZA,1332,272,1060,20.42
+Clinic (Neighbourhood),SANTO ANDRÉ,2571,508,2063,19.76
+Clinic (Neighbourhood),SANTO ANTÔNIO,2746,484,2262,17.63
+Clinic (Neighbourhood),SANTOS DUMONT,1276,369,907,28.92
+Clinic (Neighbourhood),SANTOS REIS,547,112,435,20.48
+Clinic (Neighbourhood),SEGURANÇA DO LAR,145,28,117,19.31
+Clinic (Neighbourhood),SOLON BORGES,469,69,400,14.71
+Clinic (Neighbourhood),SÃO BENEDITO,1439,287,1152,19.94
+Clinic (Neighbourhood),SÃO CRISTÓVÃO,1836,363,1473,19.77
+Clinic (Neighbourhood),SÃO JOSÉ,1977,428,1549,21.65
+Clinic (Neighbourhood),SÃO PEDRO,2448,515,1933,21.04
+Clinic (Neighbourhood),TABUAZEIRO,3132,573,2559,18.3
+Clinic (Neighbourhood),UNIVERSITÁRIO,152,32,120,21.05
+Clinic (Neighbourhood),VILA RUBIM,851,141,710,16.57
+Weekday,Friday,19019,4037,14982,21.23
+Weekday,Monday,22715,4690,18025,20.65
+Weekday,Saturday,39,9,30,23.08
+Weekday,Thursday,17247,3338,13909,19.35
+Weekday,Tuesday,25640,5152,20488,20.09
+Weekday,Wednesday,25867,5093,20774,19.69
+Patient Age Group,Adults,30072,5656,24416,18.81
+Patient Age Group,Children/Teens,27379,5997,21382,21.9
+Patient Age Group,Seniors,21173,3242,17931,15.31
+Patient Age Group,Unknown,1,0,1,0.0
+Patient Age Group,Young Adults,31902,7424,24478,23.27
